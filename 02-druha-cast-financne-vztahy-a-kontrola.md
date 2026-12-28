@@ -56,6 +56,15 @@ Odsek 7 upravuje rozpočtový tok: riadiaci orgán poskytuje prostriedky z fondo
 
 Príklad: Prijímateľ vybuduje z príspevku turistické zariadenie, ktoré počas troch rokov po ukončení projektu prináša vstupné vyššie, než predpokladal v žiadosti. Rozdiel medzi skutočným a predpokladaným príjmom je povinný vrátiť spôsobom určeným v zmluve.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2To/2/2019](https://www.nsud.sk/data/att/79c/514216.b4c7e8.pdf) — 14. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2To-2-2019.md)
+  > „Na rozdiel od tejto predchádzajúcej praxe sa odvolací súd a jeho senát konajúci v prerokúvanom prípade domnieva, že rozhodovanie o náhrade škody prislúcha trestnému súdu práve preto, že je úplne irelevantné, či uzatvoreniu zmluvy o poskytnutí nenávratného finančného prostriedku (ďalej len „NFP“) predchádzalo konanie o žiadosti a akú malo povahu. V čase uzatvorenia zmluvy už konanie o žiadosti bolo spravidla ukončené. Z týchto dôvodov aj proces vrátenia celého alebo časti poskytnutého NFP sa riadi uzatvorenou zmluvou podľa § 24 ods. 1 zákona č. 528/2008 Z. z. za podmienok a spôsobom uvedeným v zmluve.“
+  *Poznámka:* K otázke, či o vrátení príspevku môže rozhodnúť trestný súd v adhéznom konaní, nie je prax trestných senátov NS SR jednotná (porov. 3To/10/2018 a 2To/2/2019).
+- *NS SR* [3To/10/2018](https://www.nsud.sk/data/att/79f/639793.943ef7.pdf) — 20. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3To-10-2018.md)
+  > „Obdobná situácia je aj v prípade konania o vrátení poskytnutého príspevku, ktoré sa riadi § 24 zákona č. 528/2008 Z. z. v spojení s § 31 ods. 12 zák. č. 523/2004 Z. z. a zákona č. 71/1967 Zb. s naopak, následnou možnosťou súdneho správneho prieskumu. V danom prípade nejde o náhradu škody uplatniteľnú v trestnom konaní, ale de facto o vrátenie protiprávne získaného finančného príspevku. Za takej situácie potom trestný súd, ktorý v adhéznom konaní podľa § 46 ods. 3 Trestného poriadku rozhoduje o civilnoprávnom nároku poškodeného na náhradu škody, nie je oprávnený atrahovať si kompetenciu správneho orgánu a samostatne posudzovať, či (ne) došlo k porušeniu predpisov administratívnoprávnej povahy a či teda je dôvod na vrátenie poskytnutých príspevkov a príp. v akom rozsahu.“
+  *Poznámka:* K otázke, či o vrátení príspevku môže rozhodnúť trestný súd v adhéznom konaní, nie je prax trestných senátov NS SR jednotná (porov. 3To/10/2018 a 2To/2/2019).
+
 ### § 24a — Rozdelenie výťažku z predaja zálohu
 
 **Znenie predpisu:**
@@ -498,6 +507,12 @@ Odsek 10 vymenúva obsah správy (kód podľa informačného monitorovacieho sys
 
 Príklad: Prijímateľ pri internom audite zistí, že zamestnanec zaúčtoval na projekt cestovné náhrady za služobnú cestu nesúvisiacu s projektom. Podľa odseku 7 je povinný to bezodkladne oznámiť riadiacemu orgánu, ktorý vypracuje správu o nezrovnalosti a rieši vrátenie príslušnej časti príspevku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžfk/43/2020](https://obcan.justice.sk/content/public/item/9c780de1-2894-4c72-8b35-4dc6763c2488) — 1. 3. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžfk-43-2020.md)
+  > „Pokiaľ v rámci výkonu svojich oprávnení žalovaný zistí existenciu nezrovnalosti, je povinný túto skutočnosť oznámiť žalobcovi ako prijímateľovi (viď § 26 ods. 3 zák. č. 528/2008 Z. z.) prostredníctvom tzv. správy o zistenej nezrovnalosti.“
+  *Poznámka:* Pasáž je súčasťou citácie z uznesenia NS SR 1Sžf/87/2015, na ktoré súd nadväzuje.
+
 ### § 27 — Finančná oprava
 
 **Znenie predpisu:**
@@ -576,6 +591,17 @@ Odsek 8 ukladá orgánu podľa zákona č. 25/2006 Z. z. informačnú povinnosť
 
 Príklad: Prijímateľ zadal zákazku na stavebné práce, pričom v súťažných podkladoch vyžadoval referencie len zo stavieb v jednom okrese. Riadiaci orgán vyhodnotí podmienku ako diskriminačnú s možným vplyvom na výsledok a vyzve prijímateľa na vrátenie príspevku vzťahujúceho sa na zákazku. Ak prijímateľ nezaplatí, nasleduje podnet orgánu podľa zákona č. 25/2006 Z. z. a následne správne konanie o vrátení sumy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sžfk/24/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžfk-24-2021.md)
+  > „V stručnosti je potrebné ešte uviesť, že žalovaný nemusel podľa § 27a ods. 2 zákona č. 528/2008 Z.z. dávať podnet ÚVO, keď už kontrola vykonaná ÚVO prebehla, ako sa tomu stalo i v práve súdenej veci. Uvedené ustanovenie, ak sa nemá vykladať celkom absurdne, platí len pre situácie, keď sa riadiaci orgán dozvie o porušení pravidiel verejného obstarávania od iného orgánu, ktorým nie je ÚVO, alebo dospeje sám k takému záveru, pričom následne účelom pravidla v odseku 2 je zabezpečiť, aby ústredný orgán štátnej správy príslušný pre štátny dohľad vo verejnom obstarávaní (dnes § 140 ods. 1 zákona č. 543/2015 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov v znení neskorších predpisov) prijal kvalifikovaný záver o porušení pravidiel verejného obstarávania.“
+- *NSS SR* [8Sfk/10/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-10-2024.md)
+  > „Po vydaní protokolu podľa § 27a ods. 5 zákona o pomoci a podpore už príslušný orgán nevykonáva posudzovanie otázky porušenia pravidiel verejného obstarávania, ale iba rozhodne o povinnosti vrátiť jeden a pol násobok sumy uvedenej v žiadosti. Závery uvedené v protokole tak už príslušný orgán neposudzuje a nekontroluje, teda v tomto smere nerealizuje správnu úvahu.“
+- *NSS SR* [1Sfk/122/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-122-2022.md)
+  > „K uvedenému kasačný súd uvádza, že rozhodnutie vydané podľa § 27a ods. 5 zákona o pomoci a podpore z fondov ES je preskúmateľné správnym súdom.“
+  >
+  > „Kasačný súd preto konštatuje, že sťažovateľ by sa mohol proti rozhodnutiu, ktoré by ministerstvo vydalo podľa § 27a ods. 5 zákona o pomoci a podpore z fondov ES, brániť správnou žalobou. V rámci správneho súdneho konania o takejto žalobe by bol potom možný aj správny súdny prieskum protokolu žalovaného.“
+
 ### § 28 — Vysporiadanie finančných vzťahov
 
 **Znenie predpisu:**
@@ -637,6 +663,13 @@ Odsek 8 je prakticky najdôležitejší. Ak prijímateľ povinnosť vrátiť pr�
 Odseky 9 a 10 určujú, kam odvádza prostriedky osoba, ktorej bol uložený odvod za porušenie finančnej disciplíny, vrátane osobitného režimu pre národné projekty Ústredia práce, sociálnych vecí a rodiny. Odsek 11 upravuje zníženie príjmu z penále o úrok z omeškania, ktorý je príjmom Únie podľa čl. 72 písm. h) nariadenia (EÚ) č. 1303/2013. Odsek 12 upravuje vysporiadanie neoprávnene vyplatených prostriedkov voči Európskej komisii certifikačným orgánom.
 
 Príklad: Prijímateľ má vrátiť 12 000 eur z dôvodu neoprávneného výdavku a zároveň predkladá žiadosť o platbu na 30 000 eur. V oznámení o vysporiadaní navrhne započítanie; po súhlase riadiaceho orgánu a schválení certifikačným orgánom dostane platbu znížená o 12 000 eur a pohľadávka riadiaceho orgánu zanikne.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžfk/79/2019](https://obcan.justice.sk/content/public/item/95de95f7-56bb-4a91-a389-a3606238c33e) — 29. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-10Sžfk-79-2019.md)
+  > „Správa a Žiadosť, resp. ďalšie správne akty napadnuté žalobou sťažovateľa tak nemožno považovať za konečné rozhodnutie o povinnosti vrátiť poskytnutý príspevok, alebo jeho časť, keďže týmto rozhodnutím by bolo (v prípade porušenia finančnej disciplíny) až rozhodnutie príslušného orgánu verejnej správy vydané v režime zákona č. 523/2004 Z.z., na ktorý odkazuje ust. § 28 ods. 8 zákona č. 528/2008 Z.z.“
+  >
+  > „Taktiež je potrebné uviesť, že bez ohľadu na to, či ide o žiadosť o vrátenie NFP podľa § 27a zákona č. 528/2008 Z.z., alebo podľa § 28 ods. 8 tohto zákona, v oboch prípadoch ide o správne akty, ktorými sa kontrolovanému subjektu neukladá povinnosť vrátiť finančné prostriedky.“
 
 ### § 28a — Dohoda o splátkach a dohoda o odklade plnenia
 
@@ -701,6 +734,11 @@ Odsek 4 určuje lehotu na uzavretie dohody – do dňa určeného na vrátenie v
 Odsek 11 umožňuje uzavrieť dohodu aj s inou osobou než prijímateľom – s osobou zaviazanou súdnym rozhodnutím týkajúcim sa projektu, s osobou blízkou zakladateľovi alebo spoločníkovi prijímateľa, alebo s ovládajúcou či ovládanou osobou podľa § 66a Obchodného zákonníka. Jej plnenie znižuje pohľadávku voči prijímateľovi.
 
 Príklad: Obchodná spoločnosť má na základe žiadosti o vrátenie zaplatiť 80 000 eur do 30 dní, čo by ohrozilo výplatu miezd. Pred uplynutím lehoty písomne požiada o splátky, uzná dlh v notárskej zápisnici a dohodne 36 mesačných splátok so stratou výhody splátok.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2To/2/2019](https://www.nsud.sk/data/att/79c/514216.b4c7e8.pdf) — 14. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2To-2-2019.md)
+  > „Podobne k vráteniu príspevku dochádza nielen v dôsledku rozhodnutia o žiadosti o príspevok, ale aj za podmienok a spôsobom uvedeným v zmluve alebo v rozhodnutí alebo ak prijímateľ postupuje podľa § 28a zákona č. 528/2008 Z. z. a uzatvorí s poskytovateľom dohodu o splátkach alebo dohodu o odklade plnenia. V takom prípade sa správne konanie nezačína.“
 
 ### § 28b — Osobitné ustanovenia k správe pohľadávok
 

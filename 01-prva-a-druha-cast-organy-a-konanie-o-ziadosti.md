@@ -52,6 +52,13 @@ Písmeno a) určuje okruh orgánov verejnej moci, ktorých postavenie a právomo
 
 Písmená c) a d) napokon ohlasujú dve procesné jadrá zákona: konanie o žiadosti o nenávratný finančný príspevok (§ 13 a nasl., § 35 a nasl.) a kontrolu projektu (§ 24c a nasl.).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžfk/33/2020](https://obcan.justice.sk/content/public/item/39aec15e-1e5d-420f-86f5-48d967f611ef) — 14. 12. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-10Sžfk-33-2020.md)
+  > „Na právne vzťahy pri poskytovaní tohto príspevku v uvedenom programovom období sa vzťahujú ustanovenia zákona č. 292/2014 Z.z., ktorý upravuje príspevok poskytovaný z európskych štrukturálnych a investičných fondov (§ 1 ods. 1 zákona č. 292/2014 Z.z.).“
+  >
+  > „Je zrejmé, že právny režim zavedený pri poskytovaní nenávratného finančného príspevku z fondov Európskej únie pre programové obdobie 2007 - 2013 upravený zákonom č. 528/2008 Z.z. … bol nahradený právnou úpravou pre programové obdobie 2014 - 2021 v zákone č. 292/2014 Z.z., a javí sa, že ustanovenia spojené s ochranou finančných záujmov Európskej únie v „starom“ predpise, v § 26 zákona č. 528/2008 Z.z., boli prevzaté do § 37 „nového“ zákona č. 292/2014 Z.z. Krajský súd však opomenul skúmať, či bol predchádzajúci právny režim skutočne v celej svojej komplexnosti prevzatý bezo zmeny (resp. bez podstatnej zmeny) do novej právnej úpravy, konkrétne ide o ustanovenie § 27a zákona č. 528/208 Z.z. a ustanovenia § 41 a 41a zákona č. 292/2014 Z.z. a teda či aj judikatúru na tento predchádzajúci režim sa vzťahujúcu, je možné použiť aj na nový právny režim.“
+
 ### § 2 — Vymedzenie pojmov
 
 **Znenie predpisu:**
@@ -303,6 +310,11 @@ Odsek 5 ukladá zriadiť monitorovací výbor, ktorého zloženie upraví štat�
 Odsek 6 oprávňuje riadiaci orgán pozastaviť, zamietnuť alebo upraviť výšku platby pre projekt alebo jeho časť, ak zistí nedostatky v postupe prijímateľa a partnera. Ide o nástroj finančného riadenia, ktorý pôsobí ešte pred vznikom pohľadávky z príspevku: neoprávnené výdavky sa jednoducho neuhradia. Odsek 7 zakladá povinnosť súčinnosti prijímateľa, partnera a ich dodávateľov.
 
 Príklad: Prijímateľ predloží žiadosť o platbu, ktorej súčasťou sú faktúry za stavebné práce. Riadiaci orgán zistí, že časť prác nebola vykonaná v súlade so zmluvou o dielo. Podľa odseku 6 môže platbu v tejto časti zamietnuť a od dodávateľa prác môže podľa odseku 7 požadovať súčinnosť pri overení skutočného rozsahu plnenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžf/87/2015](https://www.nsud.sk/data/att/72c/580861.9c7910.pdf) — 14. 2. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžf-87-2015.md)
+  > „Zákon oprávňuje žalovaného v prípade tvrdeného porušenia pravidiel a postupov verejného obstarávania, aby v tomto štádiu výkonu dohľadových oprávnení mohol žalobcu popri oznámení o zistenej nezrovnalosti vyzvať na vrátenie poskytnutého príspevku alebo jeho časti na predmet zákazky (§ 27a ods. 1 zák. č. 528/2008 Z.z.), resp. pozastaviť, zamietnuť alebo upraviť výšku platby pre projekt alebo jeho časť (§ 7 ods. 6 zák. č. 528/2008 Z.z.).“
 
 ### § 8 — Sprostredkovateľský orgán
 
@@ -632,6 +644,12 @@ Odseky 14 až 17 obsahujú výluky pre technickú pomoc, národné projekty, ve�
 
 Príklad: Žiadosť obce bola neschválená, pretože výberová komisia nesprávne vyhodnotila kritérium počtu obyvateľov. Obec podá do siedmich dní odôvodnenú žiadosť o preskúmanie. Štatutárny orgán zistí rozpor s výberovým kritériom, rozhodnutie zruší a súčasne žiadosť schváli.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sfk/122/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-122-2022.md)
+  > „Z ústavne súladného výkladu § 14 ods. 18 zákona č. 528/2008 Z. z. o pomoci a podpore poskytovanej z fondov Európskeho spoločenstva v znení neskorších predpisov, ako aj z jeho účelu, úmyslu zákonodarcu a systematického zaradenia vyplýva, že neprípustnosť súdneho prieskumu sa vzťahuje len na konanie o žiadosti o nenávratný finančný príspevok podľa § 14 zákona č. 528/2008 Z. z. (prípadne na nadväzujúce prieskumné konanie podľa § 14 ods. 6 až 10 zákona č. 528/2008 Z. z.). Nevzťahuje sa teda na všetky konania obsiahnuté v druhej časti zákona o pomoci a podpore a ani na konanie podľa § 27a ods. 5 zákona č. 528/2008 Z. z.“
+  *Poznámka:* Kasačný súd tu preberá právnu vetu uznesenia NSS SR 5Sžfk/64/2019 (č. 8/2022 ZNSS).
+
 ### § 15 — Zmluva
 
 **Znenie predpisu:**
@@ -655,6 +673,13 @@ Odsek 3 viaže platnosť zmluvného vzťahu na trvajúce splnenie podmienok pod�
 Odsek 4 deklaruje, že zmluva upravuje práva a povinnosti prijímateľa a riadiaceho orgánu. Obsah zmluvy je pritom predurčený vzorom zmluvy vydaným centrálnym koordinačným orgánom (§ 6 ods. 2 písm. e)) a prílohou výzvy (§ 13 ods. 4 písm. b)). Odsek 5 vylučuje použitie odsekov 2 a 3 na veľké projekty, pre ktoré platia § 18 ods. 8 až 10.
 
 Príklad: Prijímateľ ako podmienku oprávnenosti preukazoval, že nemá daňové nedoplatky. Ak počas realizácie projektu vznikne nedoplatok a podmienka sa podľa výzvy vyžaduje trvalo, riadiaci orgán je podľa odseku 3 oprávnený od zmluvy odstúpiť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/41/2019](https://www.nsud.sk/data/att/b71/638564.e9462d.pdf) — 30. 7. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-41-2019.md)
+  > „Vzhľadom na vyššie uvedené dovolací súd konštatuje, že priamo zo zákona o podpore vyplýva povinnosť pre poskytovateľa a prijímateľa uzatvoriť zmluvu o poskytnutí NFP podľa ust. § 269 ods. 2 Obchodného zákonníka. Zákon o pomoci predstavuje právny predpis, ktorý možno zaradiť medzi právne predpisy verejnoprávneho charakteru, rovnako ako zákon č. 523/2004 Z. z. o rozpočtových pravidlách verejnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov, podľa ktorých bola Zmluva o poskytnutí NFP uzavretá.“
+- *NS SR* [2Sžfk/2/2018](https://obcan.justice.sk/content/public/item/b079de75-38ed-4b9c-b1c7-8e7301185815) — 29. 1. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Sžfk-2-2018.md)
+  > „Je nepochybné, že v zmysle § 15 ods. 1 zákona č. 528/2008 Z.z. sa úspešnému predkladateľovi žiadosti a v preskúmavanej veci aj sťažovateľovi pomoc, resp. podpora poskytuje na základe súkromnoprávneho vzťahu, ktorý vychádza zo zmluvy uzavretej podľa § 269 ods. 2 Obchodného zákonníka. Ďalej však, ako správne konštatoval sťažovateľ, žalovaný 2/ vystupuje v pozícii orgánu verejnej správy, t. j. ako riadiaci orgán, ktorý zverené finančné zdroje spravuje s dohľadovým vrchnostenským oprávnením, ktoré mu vyplýva najmä z ustanovení - § 24b a nasl. zákona č. 528/2008 Z.z. (výkon dohľadu nad plnením podmienok poskytnutia pomoci a podpory, súlad platby a súvisiacej dokumentácie so záväznými predpismi, či hospodárnosť, efektívnosť, účinnosť a účelnosť použitia pomoci a podpory), resp. - § 26 zákona č. 528/2008 Z.z. (výkon ochrany finančných záujmov vrátane zistenia nezrovnalostí).“
 
 #### Tretí oddiel — Osobitné procesné ustanovenia
 

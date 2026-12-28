@@ -58,6 +58,11 @@ Odsek 5 vylučuje použitie odseku 1 na projekty technickej pomoci; tie sa nepos
 
 Pre prax je dôležité, že tretia časť neobsahuje obdobu negatívnych podmienok podľa § 12 ods. 5 a 6 (nelegálne zamestnávanie, trest zákazu prijímať dotácie); tie sú výslovne formulované len pre druhú časť. Prípadné obmedzenia pri podpore v pôdohospodárstve treba preto hľadať v podmienkach výzvy alebo v iných predpisoch.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžo/11/2012](https://obcan.justice.sk/content/public/item/0c00fda8-63a0-4018-9094-2cca199ab455) — 28. 11. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-11-2012.md)
+  > „Senát odvolacieho súdu súčasne dáva do pozornosti, že podľa ust. § 12 ods. 2, § 35 ods. 2 zákona č. 528/2008 Z. z. na poskytnutie pomoci a podpory nie je právny nárok. Uvedenou právnou normou zákonodarca zveril príslušnému správnemu orgánu v zmysle zákona č. 528/2008 Z. z. právomoc rozhodnúť o pomoci a podpore formou nenávratného finančného príspevku žiadateľovi výlučne na základe vlastnej úvahy postupom zákonom stanoveným.“
+
 ### § 36 — Výzva
 
 **Znenie predpisu:**
@@ -191,6 +196,16 @@ Odsek 9 umožňuje štatutárnemu orgánu platobnej agentúry z vlastného podne
 Odsek 14 vylučuje technickú pomoc a odsek 15 ustanovuje, že rozhodnutia vydané v konaní podľa tretej časti nie sú preskúmateľné súdom; poznámka pod čiarou odkazuje na § 7 písm. h) Správneho súdneho poriadku. Ochrana žiadateľa sa tak obmedzuje na mechanizmy podľa odsekov 7 až 10.
 
 Príklad: Poľnohospodár dostane rozhodnutie o neschválení, pretože mu platobná agentúra nepriznala body za vytvorenie pracovných miest. Do 15 dní podá odôvodnenú žiadosť o preskúmanie; riadiaci orgán zistí, že body mali byť priznané, a rozhodnutie zmení.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/60/2012](https://www.nsud.sk/data/att/679/664148.a082bb.pdf) — 5. 2. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Sžo-60-2012.md)
+  > „Dňa 01.04.2012 nadobudol účinnosť § 37 ods. 15 zákona č. 528/2008 Z.z., ktorý vylučuje súdny prieskum rozhodnutí vydaných podľa danej časti zákona č. 528/2008 Z.z. K uvedenému ustanoveniu zákona nebolo stanovené, že sa má postupovať podľa starej právnej úpravy, preto prvostupňový správne aplikoval už novú právnu úpravu.“
+  >
+  > „Pri zmene právnej úpravy sa na právne vzťahy vzniknuté pred účinnosťou novej právnej úpravy, v čase rozhodovania súdu aplikuje nová právna úprava. Predchádzajúca právna úprava sa aplikuje len vtedy, ak je to v zákone výslovne ustanovené, čo však nie je tento prípad.“
+  *Poznámka:* Rozhodnutie bolo vydané podľa Občianskeho súdneho poriadku; od 1. 7. 2016 sa súdny prieskum riadi Správnym súdnym poriadkom.
+- *NS SR* [6Sžo/11/2012](https://obcan.justice.sk/content/public/item/0c00fda8-63a0-4018-9094-2cca199ab455) — 28. 11. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-11-2012.md)
+  > „Z dôvodov uvedených vyššie nie je možné považovať za nezákonný zásah do práva žalobcu čerpať skôr mu priznané finančné príspevky z rozpočtov Európskej únie skutočnosť, že platobná agentúra mu najskôr schválila jeho žiadosť o poskytnutie príspevku a následne v preskúmavacom konaní v zmysle § 37 ods. 9 zákona č. 528/2008 Z. z. bolo rozhodnuté o neschválení jeho žiadosti a súčasne bolo zrušené predchádzajúce rozhodnutie, ktorým jeho žiadosť bola schválená. V tejto súvislosti odvolací súd dáva do pozornosti, že zákonodarca v zákone č. 528/2008 Z. z. nastoľuje ďalšie mechanizmy ochrany pred neoprávneným čerpaním finančných prostriedkov z európskych fondov, v zmysle uplatňovania ktorých príslušné orgány štátnej správy majú oprávnenie až do ukončenia programu, na základe ktorého sa finančné príspevky z európskych fondov poskytujú, preskúmavať splnenie podmienok na poskytnutie nenávratného finančného príspevku.“
 
 ### § 38 — Zmluva
 
