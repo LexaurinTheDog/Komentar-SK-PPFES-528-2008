@@ -602,6 +602,10 @@ Príklad: Prijímateľ zadal zákazku na stavebné práce, pričom v súťažný
   >
   > „Kasačný súd preto konštatuje, že sťažovateľ by sa mohol proti rozhodnutiu, ktoré by ministerstvo vydalo podľa § 27a ods. 5 zákona o pomoci a podpore z fondov ES, brániť správnou žalobou. V rámci správneho súdneho konania o takejto žalobe by bol potom možný aj správny súdny prieskum protokolu žalovaného.“
 
+**Hranice postupu pri verejnom obstarávaní.** Pri posudzovaní možnosti uplatniť nárok v trestnom konaní súd výslovne vylúčil postup podľa vtedajšieho § 27a. Skutok spočíval v predložení falšovaného dokladu o spolufinancovaní pri žiadosti o príspevok. Predpokladom osobitného postupu bolo porušenie pravidiel a postupov verejného obstarávania.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
 ### § 28 — Vysporiadanie finančných vzťahov
 
 **Znenie predpisu:**
