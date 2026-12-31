@@ -20,4 +20,8 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 13 rozhodnutí,
 | NSS SR | [5Sžfk/24/2021](NSS-SR-5Sžfk-24-2021.md) | 27. 4. 2023 | rozsudok | § 27a | [NSS-SR-5Sžfk-24-2021.md](NSS-SR-5Sžfk-24-2021.md) |
 | NSS SR | [8Sfk/10/2024](NSS-SR-8Sfk-10-2024.md) | 20. 2. 2025 | rozsudok | § 27a | [NSS-SR-8Sfk-10-2024.md](NSS-SR-8Sfk-10-2024.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (62):** § 2, § 3, § 4, § 5, § 6, § 8, § 9, § 10, § 11, § 12, § 13, § 16, § 18, § 19, § 20, § 21, § 22, § 23, § 24a, § 24b, § 24c, § 24d, § 24e, § 24f, § 24g, § 24h, § 24i, § 24j, § 25, § 27, § 28b, § 29, § 30, § 31, § 32, § 33, § 34, § 36, § 38, § 39, § 40, § 41, § 42, § 43, § 44, § 45, § 45a, § 46, § 46a, § 46aa, § 46ab, § 46ac, § 46ad, § 46ae, § 46af, § 46ag, § 46ah, § 46ai, § 46aj, § 46ak, § 46b, § 47
+**Judikatúra priamo v texte komentára**
+
+[§ 13](../01-prva-a-druha-cast-organy-a-konanie-o-ziadosti.md#-13--v%C3%BDzva)
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (61):** § 2, § 3, § 4, § 5, § 6, § 8, § 9, § 10, § 11, § 12, § 16, § 18, § 19, § 20, § 21, § 22, § 23, § 24a, § 24b, § 24c, § 24d, § 24e, § 24f, § 24g, § 24h, § 24i, § 24j, § 25, § 27, § 28b, § 29, § 30, § 31, § 32, § 33, § 34, § 36, § 38, § 39, § 40, § 41, § 42, § 43, § 44, § 45, § 45a, § 46, § 46a, § 46aa, § 46ab, § 46ac, § 46ad, § 46ae, § 46af, § 46ag, § 46ah, § 46ai, § 46aj, § 46ak, § 46b, § 47

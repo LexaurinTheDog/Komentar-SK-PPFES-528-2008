@@ -566,6 +566,10 @@ Odsek 5 vymedzuje lehotu na podávanie žiadostí a požiadavku, aby žiadosť b
 
 Príklad: Riadiaci orgán počas otvorenej výzvy rozhodne rozšíriť okruh oprávnených žiadateľov o neziskové organizácie. Ide o zmenu podmienky podľa odseku 3 písm. a), preto výzvu nemôže iba upraviť, ale musí ju zrušiť, vrátiť podané žiadosti a vyhlásiť novú výzvu.
 
+**Podmienky konkrétnej výzvy.** Pri žiadosti z roku 2011 súd vychádzal z príručky k výzve OPŽP-PO4-11-3 v spojení s ods. 4 písm. c). Pravé uznesenie obce neobsahovalo všetky požadované údaje o výdavkoch a spolufinancovaní. Bez riadneho doplnenia by bola žiadosť vyradená. Falšovaná príloha preto zasiahla priamo do posúdenia podmienok pomoci.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
 ### § 14 — Konanie o žiadosti
 
 **Znenie predpisu:**
@@ -650,6 +654,14 @@ Príklad: Žiadosť obce bola neschválená, pretože výberová komisia nesprá
   > „Z ústavne súladného výkladu § 14 ods. 18 zákona č. 528/2008 Z. z. o pomoci a podpore poskytovanej z fondov Európskeho spoločenstva v znení neskorších predpisov, ako aj z jeho účelu, úmyslu zákonodarcu a systematického zaradenia vyplýva, že neprípustnosť súdneho prieskumu sa vzťahuje len na konanie o žiadosti o nenávratný finančný príspevok podľa § 14 zákona č. 528/2008 Z. z. (prípadne na nadväzujúce prieskumné konanie podľa § 14 ods. 6 až 10 zákona č. 528/2008 Z. z.). Nevzťahuje sa teda na všetky konania obsiahnuté v druhej časti zákona o pomoci a podpore a ani na konanie podľa § 27a ods. 5 zákona č. 528/2008 Z. z.“
   *Poznámka:* Kasačný súd tu preberá právnu vetu uznesenia NSS SR 5Sžfk/64/2019 (č. 8/2022 ZNSS).
 
+**Postavenie riadiaceho orgánu.** Pri preverovaní podmienok výzvy a súladu predložených dokumentov s osobitnými predpismi podľa vtedajšieho ods. 2 konal orgán vrchnostensky. Rozhodnutím o schválení alebo neschválení podľa ods. 4 sa táto verejnoprávna fáza končila. Pre posúdenie právomoci pri následnom vrátení plnenia súd samostatne skúmal zmluvný vzťah.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
+**Časová hranica preskúmania schválenej žiadosti.** Najvyšší súd pri výklade vtedajšieho odseku 8 viazal možnosť zmeny rozhodnutia na čas pred zaslaním návrhu zmluvy. V posudzovanej veci už bola zmluva uzavretá. Skorší príkaz správnemu orgánu konať neurčoval obsah jeho rozhodnutia. Súd považoval za potrebné správne konanie zastaviť.
+
+*NS SR, rozsudok zo dňa 1. 7. 2014, [3Sžf/118/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=166321), ECLI:SK:NSSR:2014:1012200156.1.*
+
 ### § 15 — Zmluva
 
 **Znenie predpisu:**
@@ -682,6 +694,10 @@ Príklad: Prijímateľ ako podmienku oprávnenosti preukazoval, že nemá daňov
   > „Je nepochybné, že v zmysle § 15 ods. 1 zákona č. 528/2008 Z.z. sa úspešnému predkladateľovi žiadosti a v preskúmavanej veci aj sťažovateľovi pomoc, resp. podpora poskytuje na základe súkromnoprávneho vzťahu, ktorý vychádza zo zmluvy uzavretej podľa § 269 ods. 2 Obchodného zákonníka. Ďalej však, ako správne konštatoval sťažovateľ, žalovaný 2/ vystupuje v pozícii orgánu verejnej správy, t. j. ako riadiaci orgán, ktorý zverené finančné zdroje spravuje s dohľadovým vrchnostenským oprávnením, ktoré mu vyplýva najmä z ustanovení - § 24b a nasl. zákona č. 528/2008 Z.z. (výkon dohľadu nad plnením podmienok poskytnutia pomoci a podpory, súlad platby a súvisiacej dokumentácie so záväznými predpismi, či hospodárnosť, efektívnosť, účinnosť a účelnosť použitia pomoci a podpory), resp. - § 26 zákona č. 528/2008 Z.z. (výkon ochrany finančných záujmov vrátane zistenia nezrovnalostí).“
 
 #### Tretí oddiel — Osobitné procesné ustanovenia
+
+**Odstúpenie a vrátenie príspevku.** Podľa súdu sa po schválení žiadosti pomoc poskytovala na základe súkromnoprávnej zmluvy. V posudzovaných podmienkach bol dôvodom na odstúpenie aj právoplatným rozsudkom preukázaný trestný čin súvisiaci s hodnotením a výberom projektov. Súd pripustil uplatnenie nároku v trestnom konaní, ale pre potrebu ďalších dôkazov odkázal ministerstvo na civilný proces.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
 
 ### § 16 — Národné projekty
 
